@@ -339,6 +339,7 @@ backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 
 backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-18,1
 backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-22,1
 backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-24,1
+backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-12-05,1
 backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,libpython3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-23,1
 backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,libpython3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-28,1
 backports-ppa,python3.11,libpython3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,libpython3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-08-15,1
@@ -445,6 +446,7 @@ backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 i
 backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-stdlib,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-18,1
 backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-stdlib,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-22,1
 backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-stdlib,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-24,1
+backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,libpython3.11-stdlib,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-12-05,1
 backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,libpython3.11-stdlib,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-23,1
 backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,libpython3.11-stdlib,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-28,1
 backports-ppa,python3.11,libpython3.11-stdlib 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,libpython3.11-stdlib,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-08-15,1
@@ -630,6 +632,7 @@ backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute
 backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-18,1
 backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-22,1
 backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-24,1
+backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-12-05,1
 backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,python3.11,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-05-04,3
 backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,python3.11,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-23,1
 backports-ppa,python3.11,python3.11 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,python3.11,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-28,1
@@ -1052,6 +1055,7 @@ backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in 
 backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-18,1
 backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-22,1
 backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-11-24,1
+backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64,python3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64,Release,Published,False,2026-12-05,1
 backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,python3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-05-02,2
 backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,python3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-23,1
 backports-ppa,python3.11,python3.11-minimal 3.11.0~rc1-1ubuntu1~26.04.1~ppa3 in resolute amd64v3,python3.11-minimal,3.11.0~rc1-1ubuntu1~26.04.1~ppa3,resolute,amd64v3,Release,Published,False,2026-07-28,1
@@ -1390,6 +1394,7 @@ backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in ja
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-02,7
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-03,4
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-04,11
+backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-05,1
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2025-12-16,2
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-21,2
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-08-12,1
@@ -1587,6 +1592,7 @@ backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in re
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,16
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,12
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,13
+backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,2
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-21,1
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,libpython3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-25,1
@@ -1768,6 +1774,7 @@ backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 i
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-02,12
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-03,9
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-04,18
+backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-05,2
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2025-12-16,2
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-20,2
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-08-10,1
@@ -1979,6 +1986,8 @@ backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 i
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,17
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,16
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,24
+backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,9
+backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-06,2
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-19,1
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,libpython3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-13,1
@@ -2169,6 +2178,7 @@ backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-02,12
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-03,8
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-04,18
+backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-05,2
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2025-12-16,2
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-20,2
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-21,2
@@ -2381,6 +2391,8 @@ backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,17
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,18
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,23
+backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,9
+backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-06,2
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-20,2
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,libpython3.12-stdlib 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12-stdlib,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-13,1
@@ -2625,6 +2637,7 @@ backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jam
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12t64,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-02,7
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12t64,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-03,6
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12t64,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-04,11
+backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,libpython3.12t64,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-05,1
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12t64,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2025-12-16,2
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12t64,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-22,3
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,libpython3.12t64,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-23,3
@@ -2823,6 +2836,7 @@ backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in res
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12t64,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,10
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12t64,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,11
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12t64,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,11
+backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,libpython3.12t64,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,2
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12t64,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-20,6
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12t64,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,libpython3.12t64 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,libpython3.12t64,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-25,1
@@ -3054,6 +3068,7 @@ backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-02,12
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-03,8
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-04,18
+backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-05,2
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2025-12-16,2
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-20,1
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-08-10,1
@@ -3263,6 +3278,8 @@ backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute 
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,16
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,17
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,23
+backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,9
+backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-06,2
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-20,1
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,python3.12 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-13,1
@@ -3491,6 +3508,7 @@ backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-02,7
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-03,4
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-04,11
+backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-05,1
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2025-12-16,2
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-19,1
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12-dev,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-20,1
@@ -3688,6 +3706,7 @@ backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resol
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,8
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,9
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,11
+backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,2
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-21,1
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,python3.12-dev 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-dev,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-25,1
@@ -4060,6 +4079,7 @@ backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in j
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-02,12
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-03,7
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-04,18
+backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy amd64,python3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,amd64,Release,Published,False,2026-12-05,2
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2025-12-16,2
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-04-21,1
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~22.04.1~ppa1 in jammy arm64,python3.12-minimal,3.12.3-1ubuntu0.10~22.04.1~ppa1,jammy,arm64,Release,Published,False,2026-08-10,1
@@ -4272,6 +4292,8 @@ backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in r
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,17
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,21
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,24
+backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,9
+backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-06,2
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-20,2
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,python3.12-minimal 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-minimal,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-13,1
@@ -4555,6 +4577,8 @@ backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in reso
 backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-02,8
 backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-03,6
 backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-04,7
+backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-05,7
+backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64,Release,Published,False,2026-12-06,2
 backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-19,1
 backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-04-28,1
 backports-ppa,python3.12,python3.12-venv 3.12.3-1ubuntu0.10~26.04.1~ppa2 in resolute amd64v3,python3.12-venv,3.12.3-1ubuntu0.10~26.04.1~ppa2,resolute,amd64v3,Release,Published,False,2026-07-13,1
