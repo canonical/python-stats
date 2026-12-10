@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-09T06:18:27Z",
-  "row_count": 9642,
+  "last_updated": "2026-12-10T06:18:46Z",
+  "row_count": 9685,
   "binary_count": 1425,
   "rows_by_origin": {
-    "backports-ppa": 9642
+    "backports-ppa": 9685
   }
 }
